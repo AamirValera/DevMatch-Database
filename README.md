@@ -33,4 +33,4 @@ DevMatch es una plataforma orientada a la gestión integral de hackathons, que f
 - entregas
 
 ## Trabajo final
-El proyecto utiliza un enfoque híbrido que combina la integridad del modelo relacional con la flexibilidad del modelo no relacional.
+El proyecto utiliza un enfoque híbrido que combina la integridad del modelo relacional con la flexibilidad del modelo no relacional. 
