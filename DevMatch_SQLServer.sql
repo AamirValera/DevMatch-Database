@@ -464,7 +464,7 @@ SELECT CodEquipo, NomEquipo, dbo.fn_PromedioEvaluacionEquipo(CodEquipo) AS Prome
 FROM EQUIPO;
 GO
 
--- Consulta 12: Habilidades de un participante (Función de tabla)
+-- Consulta 12: Habilidades de un participante (Función de tabla) 
 CREATE FUNCTION fn_HabilidadesParticipante (@CodParticipante INT)
 RETURNS TABLE
 AS
