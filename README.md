@@ -26,7 +26,6 @@ DevMatch es una plataforma orientada a la gestión integral de hackathons, que f
 ## Archivos del repositorio
 - DevMatch_SQLServer.sql: creación de tablas, restricciones y consultas SQL.
 - DevMatch_MongoDB.json: esquemas, carga de datos y consultas organizadas en JSON.
-- DevMatch_MongoDB.js: script para MongoDB Shell.
 
 ## Colecciones MongoDB
 - perfiles_habilidades
