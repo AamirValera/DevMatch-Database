@@ -20,8 +20,8 @@ DevMatch es una plataforma orientada a la gestión integral de hackathons, que f
 - SQL Server
 - MongoDB
 - MongoDB Compass
-- yEd Graph Editor
 - ERD Editor
+- yEd Graph Editor
 
 ## Archivos del repositorio
 - DevMatch_SQLServer.sql: creación de tablas, restricciones y consultas SQL.
